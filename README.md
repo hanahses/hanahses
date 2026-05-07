@@ -1,47 +1,97 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=493267&height=120&section=header"/>
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Righteous&color=e86af0&size=35&center=true&vCenter=true&width=1000&lines=Hi+there;My+name+is+Hanah;I'm+currently+majoring+in+Computer+Engineering;And+learning+a+little+bit+of+everything;Feel+free+to+see+what+I've+done+so+far;Welcome!+:D)](https://git.io/typing-svg)
 
-<h2>Olá! <br>
-  Me chamo Hanah e atualmente estou cursando Engenharia da Computação, e aprendendo um pouco de tudo. <br>
-  Sinta-se a vontade para ver o que já fiz até agora! <br>
-  Bem vindo!</h2>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=c19ef2&height=160&section=header"/>
 
-<div align="center">  
-  <img align="left" width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=hanahses&show_icons=true&rank_icon=github&hide=issues&count_private=true&hide_border=false&title_color=e86af0&icon_color=be29ec&text_color=e86af0&bg_color=DEG,493267,9e379f,c79dd7" alt="Hanah's github stats" /> 
-  <img align="right" width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hanahses&layout=compact&hide_border=false&theme=dracula&title_color=e86af0&text_color=e86af0&bg_color=DEG,493267,9e379f,c79dd7" />
-
-</div>
 <div align="center">
-  
-![Ashutosh's github activity graph](https://ssr-contributions-svg.vercel.app/_/hanahses?chart=3dbar&gap=0.6&scale=2&flatten=2&animation=wave&animation_duration=1&animation_delay=0.05&animation_amplitude=20&animation_frequency=0.5&animation_wave_center=10_0&format=svg&weeks=30&theme=purple) 
-</div>
-<h2>
-  <br>
-   Languages: 
-<h2>
-<div style="display: inline_block"><br>
 
-<img align="center" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" />
-<img align="center" height="70" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-<img align="center" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
-          
+# Hiii, I'm Hanah (she/her)
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com/?font=Ubuntu&size=24&duration=3000&color=E86AF0&center=true&vCenter=true&width=1000&lines=Hey!+Welcome+to+my+GitHub+profile;Oi+oi!+Bem-vindo(a)+ao+meu+GitHub+profile;¡Hola!+Bienvenido(a)+a+mi+perfil+de+GitHub)](https://git.io/typing-svg)
 
 </div>
 
-<h2>
-  <br>
-   Tools: 
-<h2>
+---
 
-<div style="display: inline_block"><br>
+# About Me
 
-<img align="center" height="60" width="60" src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg" />
-<img align="center" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" />
-<img align="center" height="60" width="60" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" />
-          
+### 🇺🇸 English
+Hey! I'm Hanah  
+Computer Engineering student currently working as a Data Engineer.  
+I really enjoy Data Engineering, Backend Software Engineering and Analytics Engineering.   
+This is the place where I share some of my projects, studies and random things I'm building along the way 🚀
+
+### 🇧🇷 Português
+Oi! Me chamo Hanah  
+Estudante de Engenharia da Computação e atualmente atuando como Engenheira de Dados.  
+Tenho interesse principalmente em Engenharia de Dados, Engenharia de Software com foco em Backend e Analytics Engineering.  
+Aqui estão alguns dos meus projetos, estudos e coisas aleatórias que venho desenvolvendo pelo caminho 🚀
+
+### 🇪🇸 Português
+¡Hola! Soy Hanah  
+Estudiante de Ingeniería de Computación y actualmente trabajando como Ingeniera de Datos.  
+Me gustan principalmente la Ingeniería de Datos, Ingeniería de Software enfocada en Backend y Analytics Engineering.  
+Aquí comparto algunos de mis proyectos, estudios y cosas que voy construyendo en el camino 🚀
+
+---
+
+# Contact
+
+<div align="left">
+
+<a href="https://www.linkedin.com/in/hanah-silva-e-siqueira-113681300/" target="_blank">
+  <img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:hanah.siqueira.uni@gmail.com">
+  <img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
 </div>
 
-<h2>Contact me:<h2>
-<a href="https://www.linkedin.com/in/hanah-silva-e-siqueira-113681300/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
-<a href = "mailto:hanah.siqueira.uni@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=red" target="_blank"></a>
+---
+
+# Experiences
+
+- Data Engineering with cloud pipelines, ETL/ELT processes and distributed data processing  
+- Backend development with Node.js, TypeScript and relational databases  
+- Scientific research in Artificial Intelligence with focus on Reinforcement Learning and Q-Learning  
+
+---
+
+# Tech Stack
+
+## Data Engineering
+
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PYSPARK-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Databricks](https://img.shields.io/badge/DATABRICKS-FF3621?style=for-the-badge&logo=databricks&logoColor=white)
+![Azure Data Factory](https://img.shields.io/badge/AZURE_DATA_FACTORY-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Airflow](https://img.shields.io/badge/APACHE_AIRFLOW-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
+![Kafka](https://img.shields.io/badge/APACHE_KAFKA-000000?style=for-the-badge&logo=apachekafka&logoColor=white)
+
+---
+
+## Backend Development
+
+![Node.js](https://img.shields.io/badge/NODE.JS-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TYPESCRIPT-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Java](https://img.shields.io/badge/JAVA-E76F00?style=for-the-badge&logo=openjdk&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/POSTGRESQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MYSQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+---
+
+## Tools
+
+![Docker](https://img.shields.io/badge/DOCKER-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Postman](https://img.shields.io/badge/POSTMAN-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
+
+---
+
+<div align="center">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=c19ef2&height=120&section=footer"/>
+
+</div>
